@@ -1,0 +1,1 @@
+import{_ as a,c as o,b as s,a as r}from"./index-DUjHMAC2.js";const t={},c={class:"error-page"};function n(_,e){return r(),o("div",c,e[0]||(e[0]=[s("h2",null,"403 - 权限不足",-1),s("p",null,"您没有权限访问此页面，请联系管理员。",-1)]))}const d=a(t,[["render",n],["__scopeId","data-v-fe0a45be"]]);export{d as default};
